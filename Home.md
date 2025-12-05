@@ -1,0 +1,62 @@
+1. Develop a JAVA program to add TWO matrices of suitable order N (The value of N should be
+read from command line arguments).
+import java.util.Scanner;
+class Demo
+{
+public static void main(String[] args)
+{
+int p, q, m, n;
+Scanner sc = new Scanner(System.in);
+System.out.println(&quot;Enter the number of rows and column size
+in the first matrix:&quot;);
+p = sc.nextInt();
+q = sc.nextInt();
+System.out.println(&quot;Enter the number of rows and column size
+in the second matrix:&quot;);
+m = sc.nextInt();
+n = sc.nextInt();
+int a[][] = new int[p][q];
+int b[][] = new int[m][n];
+int c[][] = new int[m][n];
+System.out.println(&quot;Enter all the elements of first matrix:&quot;);
+for (int i = 0; i &lt; p; i++)
+{
+for (int j = 0; j &lt; q; j++)
+{
+a[i][j] = sc.nextInt();
+}
+}
+System.out.println(&quot;Enter all the elements of second matrix:&quot;);
+for (int i = 0; i &lt; m; i++)
+{
+for (int j = 0; j &lt;n; j++)
+{
+b[i][j] = sc.nextInt();
+}
+}
+if (p == m &amp;&amp; q == n)
+{
+for (int i = 0; i &lt; p; i++)
+{
+for (int j = 0; j &lt; n; j++)
+{
+c[i][j] = a[i][j] + b[i][j];
+}
+}
+System.out.println(&quot;Matrix after addition:&quot;);
+for (int i = 0; i &lt; p; i++)
+{
+for (int j = 0; j &lt; n; j++)
+{
+System.out.print(c[i][j]+&quot;&quot;);
+}
+System.out.println(&quot;&quot;);
+}
+}
+else
+{
+System.out.println(&quot;Addition not possible&quot;);
+System.out.println(&quot;Try Again&quot;);
+}
+}
+}
